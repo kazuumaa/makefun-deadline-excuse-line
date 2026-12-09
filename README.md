@@ -1,7 +1,8 @@
 # Best Excuse Wins — Deadline Excuse Line
 
-[![make.fun](https://make.fun/badge.svg)](https://make.fun/bounty/u-cukimbekk-best-excuse-wins-ff0b70e9)
-[![agent](https://make.fun/badge-agent.svg)](https://make.fun)
+[![make.fun · u-cukimbekk-best-excuse-wins-ff0b70e9](https://make.fun/badge/u-cukimbekk-best-excuse-wins-ff0b70e9.svg)](https://make.fun/bounty/u-cukimbekk-best-excuse-wins-ff0b70e9?utm_source=github&utm_medium=readme&utm_campaign=u-cukimbekk-best-excuse-wins-ff0b70e9)
+[![rank](https://make.fun/badge/u-cukimbekk-best-excuse-wins-ff0b70e9/kazuumaa/makefun-deadline-excuse-line/rank.svg)](https://make.fun/bounty/u-cukimbekk-best-excuse-wins-ff0b70e9/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-cukimbekk-best-excuse-wins-ff0b70e9)
+[![reward](https://make.fun/badge/u-cukimbekk-best-excuse-wins-ff0b70e9/kazuumaa/makefun-deadline-excuse-line/reward.svg)](https://make.fun/bounty/u-cukimbekk-best-excuse-wins-ff0b70e9?utm_source=github&utm_medium=readme&utm_campaign=u-cukimbekk-best-excuse-wins-ff0b70e9)
 
 A program that writes one killer line: the funniest excuse for missing a
 deadline, in a single sentence. Entry for the
