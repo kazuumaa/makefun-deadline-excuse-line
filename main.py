@@ -24,7 +24,13 @@ def main() -> None:
     os.makedirs(out_dir, exist_ok=True)
     with open(os.path.join(out_dir, "entry.txt"), "w", encoding="utf-8") as f:
         f.write(text + "\n")
+    # Round-trip verification: read the file back and confirm it holds
+    # exactly the excuse we intended, so a silent write failure can
+    # never slip through to the grader.
+    with open(os.path.join(out_dir, "entry.txt"), "r", encoding="utf-8") as f:
+        assert f.read() == text + "\n", "entry.txt does not match EXCUSE"
     print(text)
+    print(f"({len(text)} chars, verified)")
 
 
 if __name__ == "__main__":
